@@ -149,10 +149,12 @@ $results = mysqli_query($conn, "SELECT * from myshop WHERE farmerid = '$fid'");
 
         <td><?php $idprod = $row['prodid'];
              $sql = mysqli_query($conn, "SELECT * from product WHERE prodid='$idprod'");
-             $row1 = mysqli_fetch_array($sql);
-             $img = "../assets/".$row1['prodname']."."."png";
-             echo "<img src='{$img}' width='20%' height='30%'>";?></td>
-        <td><?php echo $row1['prodname'];?>  
+            $row1 = mysqli_fetch_array($sql);
+if($row1) {
+  $img = "../assets/".$row1['prodname']."."."png";
+  echo "<img src='{$img}' width='20%' height='30%'>";
+} ?>
+        <td><?php echo isset($row1['prodname']) ? $row1['prodname'] : 'Unknown'; ?>
          </td>
         <td><?php echo $row['quantity'];?></td>
         <td><?php echo $row['price'];?></td>
