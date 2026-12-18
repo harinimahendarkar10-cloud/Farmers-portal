@@ -1,3 +1,15 @@
+# Farmers Portal (Krishi Mitra)
+
+## Credit
+This project was originally created by Rashi Bhansali and contributors (https://github.com/rashi-bhansali/Farmers-portal). The original design, customer pages and database structure are theirs. This is my copy with my own fixes.
+
+## My changes (farmer shop pages)
+- insert.php: fixed adding a product to the shop. It now updates an existing product instead of creating a duplicate, reads the product ID, quantity and price correctly, and redirects to My Shop
+- products.php: rebuilt the product list with an Add to Shop form for quantity and price on each row
+- myshop.php: fixed an error when a product is missing, which now shows "Unknown"
+
+---
+
 # Farmers-portal
 It is a web platform, 'Krishi Mitra', built using HTML/CSS/Bootstrap for the front end and PHP for the backend. It allows consumers to buy farm fresh products at their best prices online and for Farmers to sell their produce following the e-commerce paradigm.
 
